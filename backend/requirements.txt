@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+alembic
+mcp==2.2.0
+pytest
+httpx == 0.28.1
+groq == 1.7.0
+python-dotenv

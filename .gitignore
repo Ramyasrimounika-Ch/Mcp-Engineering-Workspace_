@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment
+.env
+.env.*
+!.env.example
+# IDE
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+# OS
+.DS_Store
+
+# Testing
+.pytest_cache/
+
+# Docker
+postgres_data/
+node_modules/
+dist/
+
+.idea/
+.vscode/
+# Temporary approval test files
+approval_test.txt
+frontend_approval_test.txt
+# Local Git metadata backup
+mcp-server-git-backup/
+# Local cloned project workspaces
+/workspaces/
